@@ -1,0 +1,99 @@
+{
+  "app": {
+    "name": "Review cockpit",
+    "tagline": "Open reviews"
+  },
+  "actions": {
+    "signInOry": "Sign in with Ory",
+    "connectGithub": "Connect GitHub",
+    "disconnectGithub": "Disconnect GitHub",
+    "refresh": "Refresh",
+    "openGithub": "Open GitHub",
+    "askAgent": "Ask for a draft",
+    "comment": "Comment",
+    "publishComment": "Publish comment",
+    "requestChanges": "Request changes",
+    "approve": "Approve"
+  },
+  "sections": {
+    "queue": "Requested reviews",
+    "overview": "Read",
+    "diff": "Diff",
+    "graph": "Graph",
+    "codebase": "Codebase",
+    "agent": "Agents"
+  },
+  "navigation": {
+    "home": "Home",
+    "reviews": "Reviews",
+    "review": "Active review",
+    "settings": "Settings"
+  },
+  "home": {
+    "badge": "For tagged reviewers",
+    "title": "Connect workspace",
+    "description": "Ory for the account. GitHub for reviews.",
+    "connectionTitle": "Connection",
+    "connectionCopy": "Ory + GitHub",
+    "demoCta": "View demo",
+    "orySignedIn": "Ory signed in",
+    "previewLabel": "Product flow",
+    "previewQueue": "Triage requested reviews",
+    "previewRisk": "Recap risks and hot files",
+    "previewReview": "Focused tree + code review"
+  },
+  "recap": {
+    "eyebrow": "Review inbox",
+    "title": "Reviews",
+    "startReview": "Open",
+    "risks": "Risks",
+    "filesToRead": "Read first"
+  },
+  "review": {
+    "tree": "Tree",
+    "code": "Code"
+  },
+  "settings": {
+    "eyebrow": "Settings",
+    "title": "Preferences",
+    "description": "Keep the interface readable for your current working context.",
+    "themeTitle": "Appearance",
+    "themeDescription": "Choose light mode for triage or dark mode for longer code reading sessions.",
+    "light": "Light",
+    "dark": "Dark",
+    "lightDescription": "Light surface, soft contrast, useful for quick daytime triage.",
+    "darkDescription": "Dark surface, lower visual fatigue, better for long review sessions."
+  },
+  "status": {
+    "oryReady": "Ory configured",
+    "oryMissing": "Ory needs setup",
+    "githubConnected": "GitHub connected",
+    "githubMissing": "Connect GitHub",
+    "connected": "Connected",
+    "missing": "Setup needed",
+    "demo": "Demo mode"
+  },
+  "copy": {
+    "setup": "Fill the Ory and GitHub variables in .env.local to test with your real reviews.",
+    "emptyQueue": "No requested reviews were found for this account.",
+    "agentHint": "Agents stay human-approved drafts: they frame risks, you decide what to post.",
+    "graphHint": "The graph shows touched files, nearby imports, and detected symbols in loaded TS/JS files.",
+    "codebaseHint": "The codebase view favors touched files and nearby dependencies so the review stays focused.",
+    "reviewReadiness": "Review readiness",
+    "reasonHint": "Read this signal before writing broad approval language.",
+    "noSymbols": "No TS/JS symbol detected.",
+    "demoWorkspace": "demo workspace",
+    "files": "files",
+    "churn": "churn",
+    "commits": "commits",
+    "threads": "threads",
+    "nodes": "nodes",
+    "agentQuestionPlaceholder": "What should I verify first?",
+    "draftPlaceholder": "Review draft...",
+    "draftGenerated": "Draft generated locally. Edit it before publishing.",
+    "connectBeforePublish": "Connect GitHub before publishing.",
+    "reviewPublished": "Review published on GitHub.",
+    "publishFailed": "Publish failed.",
+    "noDiff": "No text diff could be rendered for this pull request."
+  }
+}

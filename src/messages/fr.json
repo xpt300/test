@@ -1,0 +1,99 @@
+{
+  "app": {
+    "name": "Review cockpit",
+    "tagline": "Reviews en cours"
+  },
+  "actions": {
+    "signInOry": "Se connecter avec Ory",
+    "connectGithub": "Connecter GitHub",
+    "disconnectGithub": "Déconnecter GitHub",
+    "refresh": "Rafraîchir",
+    "openGithub": "Ouvrir GitHub",
+    "askAgent": "Demander un brouillon",
+    "comment": "Commenter",
+    "publishComment": "Publier un commentaire",
+    "requestChanges": "Demander des changements",
+    "approve": "Approuver"
+  },
+  "sections": {
+    "queue": "Reviews demandées",
+    "overview": "Lecture",
+    "diff": "Diff",
+    "graph": "Graphe",
+    "codebase": "Codebase",
+    "agent": "Agents"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "reviews": "Reviews",
+    "review": "Review active",
+    "settings": "Réglages"
+  },
+  "home": {
+    "badge": "Pour reviewers tagués",
+    "title": "Connecter l’espace",
+    "description": "Ory pour le compte. GitHub pour les reviews.",
+    "connectionTitle": "Connexion",
+    "connectionCopy": "Ory + GitHub",
+    "demoCta": "Voir la démo",
+    "orySignedIn": "Ory connecté",
+    "previewLabel": "Flux produit",
+    "previewQueue": "Triage des reviews demandées",
+    "previewRisk": "Récap des risques et fichiers chauds",
+    "previewReview": "Review focalisée tree + code"
+  },
+  "recap": {
+    "eyebrow": "Review inbox",
+    "title": "Reviews",
+    "startReview": "Ouvrir",
+    "risks": "Risques",
+    "filesToRead": "À lire"
+  },
+  "review": {
+    "tree": "Tree",
+    "code": "Code"
+  },
+  "settings": {
+    "eyebrow": "Réglages",
+    "title": "Réglages",
+    "description": "Garde l’interface lisible selon ton contexte de travail.",
+    "themeTitle": "Apparence",
+    "themeDescription": "Choisis entre un mode clair pour le triage et un mode sombre pour lire le code plus longtemps.",
+    "light": "Clair",
+    "dark": "Sombre",
+    "lightDescription": "Fond clair, contrastes doux, pratique pour une lecture rapide en journée.",
+    "darkDescription": "Fond sombre, moins de fatigue visuelle, idéal pour les longues sessions de review."
+  },
+  "status": {
+    "oryReady": "Ory configuré",
+    "oryMissing": "Ory à configurer",
+    "githubConnected": "GitHub connecté",
+    "githubMissing": "GitHub à connecter",
+    "connected": "Connecté",
+    "missing": "À configurer",
+    "demo": "Mode démo"
+  },
+  "copy": {
+    "setup": "Renseigne les variables Ory et GitHub dans .env.local pour tester avec tes vraies reviews.",
+    "emptyQueue": "Aucune review demandée trouvée pour ce compte.",
+    "agentHint": "Les agents restent en brouillon humain: ils cadrent les risques, tu décides quoi poster.",
+    "graphHint": "Le graphe montre les fichiers touchés, les imports proches et les symboles détectés dans les fichiers TS/JS chargés.",
+    "codebaseHint": "La vue codebase privilégie les fichiers touchés et leurs dépendances proches pour garder la review focalisée.",
+    "reviewReadiness": "Préparation de review",
+    "reasonHint": "Lis ce signal avant de formuler une approbation globale.",
+    "noSymbols": "Aucun symbole TS/JS détecté.",
+    "demoWorkspace": "workspace démo",
+    "files": "fichiers",
+    "churn": "churn",
+    "commits": "commits",
+    "threads": "threads",
+    "nodes": "noeuds",
+    "agentQuestionPlaceholder": "Que dois-je vérifier en premier ?",
+    "draftPlaceholder": "Brouillon de review...",
+    "draftGenerated": "Brouillon généré localement. Édite-le avant publication.",
+    "connectBeforePublish": "Connecte GitHub avant de publier.",
+    "reviewPublished": "Review publiée sur GitHub.",
+    "publishFailed": "Publication impossible.",
+    "noDiff": "Aucun diff texte ne peut être rendu pour cette pull request."
+  }
+}
